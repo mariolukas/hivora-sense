@@ -2,8 +2,8 @@
 
 Hivora Sense: AI Edge Monitoring for Asian Hornet Wick Traps
 
-## Dokumentation
+## Documentation
 
-Die Benutzer-Dokumentation (Aufbau, 3D-Druck, Software, Konfiguration, Fehlersuche) liegt im Repo
-[hivora-docs](https://github.com/mariolukas/hivora-docs) und ist veröffentlicht unter <https://docs.hivora.eu>.
-Die frühere Sphinx-Doku in diesem Repo wurde am 10.12.2026 dorthin übernommen und hier entfernt.
+The user documentation (assembly, 3D printing, software, configuration, troubleshooting) lives in the
+[hivora-docs](https://github.com/mariolukas/hivora-docs) repository and is published at <https://docs.hivora.eu>.
+The former Sphinx documentation in this repository was moved there on 2026-12-10 and removed here.
