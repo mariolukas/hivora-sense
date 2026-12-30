@@ -2,20 +2,8 @@
 
 Hivora Sense: AI Edge Monitoring for Asian Hornet Wick Traps
 
-## Dokumentation lokal bauen
+## Documentation
 
-Wenn `sphinx-build` fehlt (`command not found`), nutze eine virtuelle Umgebung:
-
-```bash
-cd /Users/mariolukas/workspace/beeguard/hivora-sense
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -U pip
-pip install -r docs/requirements.txt
-cd docs
-make html
-```
-
-Danach findest du die gebaute Doku unter:
-
-- `docs/_build/html/index.html`
+The user documentation (assembly, 3D printing, software, configuration, troubleshooting) lives in the
+[hivora-docs](https://github.com/mariolukas/hivora-docs) repository and is published at <https://docs.hivora.eu>.
+The former Sphinx documentation in this repository was moved there on 2026-12-10 and removed here.
