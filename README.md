@@ -1,9 +1,68 @@
-# hivora-sense
+# Hivora Sense – print files
 
-Hivora Sense: AI Edge Monitoring for Asian Hornet Wick Traps
+**English** · [Deutsch](LIESMICH.md)
 
-## Documentation
+Hivora Sense is an AI camera attachment that detects Asian hornets (*Vespa velutina*) at wick bait
+stations. This repository holds the ready-to-print 3D files of the current design (V120).
+The FreeCAD source files are not published here.
 
-The user documentation (assembly, 3D printing, software, configuration, troubleshooting) lives in the
-[hivora-docs](https://github.com/mariolukas/hivora-docs) repository and is published at <https://docs.hivora.eu>.
-The former Sphinx documentation in this repository was moved there on 2026-12-10 and removed here.
+## Links
+
+- Documentation (assembly, 3D printing, software, configuration): <https://docs.hivora.eu>
+- Website: <https://hivora.eu>
+- Community forum: <https://hivora.discourse.group/>
+  - Assembly guide: <https://hivora.discourse.group/t/aufbauanleitung-hivora-sense-locktopf/12>
+  - Firmware releases: <https://hivora.discourse.group/t/hivora-sense-firmware-releases/28>
+
+## Contents
+
+| Path | Content |
+|---|---|
+| `3D_Files/Konstruktion/v12/Druckdateien/` | Print files of design version V120: one print plate (3MF) per camera module and every part as a single STL |
+| `3D_Files/Konstruktion/v12/Druckdateien/README.md` | Which file to print for which camera, material and print settings ([Deutsch](3D_Files/Konstruktion/v12/Druckdateien/LIESMICH.md)) |
+| `images/` | Renderings of the parts and print plates used in this README |
+| `CHANGELOG.md` | Changes to the design, by version ([Deutsch](CHANGELOG.de.md)) |
+| `LICENSE` | GNU General Public License v3 |
+
+## Print plates (Bambu Studio, A1 mini)
+
+One plate per camera module, with all parts for one Hivora Sense in print orientation. PETG, 0.16 mm layer height, no supports, about 3 h. Re-slice the plate in Bambu Studio before printing.
+
+| OV2640 | OV3660 | OV5640 |
+|---|---|---|
+| <img src="images/druckplatten/druckplatte-ov2640.webp" width="260" alt="Print plate OV2640"> | <img src="images/druckplatten/druckplatte-ov3660.webp" width="260" alt="Print plate OV3660"> | <img src="images/druckplatten/druckplatte-ov5640.webp" width="260" alt="Print plate OV5640"> |
+| [`Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf) |
+
+## Parts list
+
+Every part as a single STL, already in print orientation. Click a file name to open it on GitHub; the download button is at the top right of the file view.
+
+| Picture | Part | File | Qty |
+|---|---|---|---|
+| <img src="images/teile/standfuss.webp" width="110" alt="Base"> | Base | [`11_standfuss_V080.stl`](3D_Files/Konstruktion/v12/Druckdateien/11_standfuss_V080.stl) | 1 |
+| <img src="images/teile/deckelring.webp" width="110" alt="Lid ring (print upside down, eyelets on the bed)"> | Lid ring (print upside down, eyelets on the bed) | [`10_deckelring_V080.stl`](3D_Files/Konstruktion/v12/Druckdateien/10_deckelring_V080.stl) | 1 |
+| <img src="images/teile/staender.webp" width="110" alt="Normal stand (camera Rev. B and C)"> | Normal stand (camera Rev. B and C) | [`03_staender_V120_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/03_staender_V120_Drucklage.stl) | 1 (Rev. B, C) |
+| <img src="images/teile/staender.webp" width="110" alt="Long stand (camera Rev. A, OV2640), 20.5 mm taller"> | Long stand (camera Rev. A, OV2640), 20.5 mm taller | [`03_staender_REV_A_V120_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/03_staender_REV_A_V120_Drucklage.stl) | 1 (Rev. A) |
+| <img src="images/teile/kameragehaeuse_links.webp" width="110" alt="Camera housing, left half"> | Camera housing, left half | [`02_kameragehaeuse_V120_links_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_links_Drucklage.stl) | 1 |
+| <img src="images/teile/kameragehaeuse_rechts.webp" width="110" alt="Camera housing, right half (antenna clip)"> | Camera housing, right half (antenna clip) | [`02_kameragehaeuse_V120_rechts_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_rechts_Drucklage.stl) | 1 |
+| <img src="images/teile/dach.webp" width="110" alt="Roof with Hivora logo (5 mm brim)"> | Roof with Hivora logo (5 mm brim) | [`01b_dach_logo_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01b_dach_logo_V120.stl) | 1 |
+| <img src="images/teile/dach.webp" width="110" alt="Roof without logo (alternative)"> | Roof without logo (alternative) | [`01_dach_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01_dach_V120.stl) | – |
+| <img src="images/teile/fokuswerkzeug_ov2640.webp" width="110" alt="Focus tool OV2640"> | Focus tool OV2640 | [`90_fokuswerkzeug_OV2640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/90_fokuswerkzeug_OV2640_V120.stl) | 1 (OV2640) |
+| <img src="images/teile/fokusgriff_ov3660.webp" width="110" alt="Focus grip OV3660"> | Focus grip OV3660 | [`92_fokusgriff_OV3660_lang_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/92_fokusgriff_OV3660_lang_V120.stl) | 1 (OV3660) |
+| <img src="images/teile/fokuswerkzeug_ov5640.webp" width="110" alt="Focus tool OV5640"> | Focus tool OV5640 | [`91_fokuswerkzeug_OV5640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/91_fokuswerkzeug_OV5640_V120.stl) | 1 (OV5640) |
+
+You need **one** stand and **one** focus tool, matching your camera. Bought parts (cup, XIAO ESP32-S3 Sense, microSD card, cable) are listed in the [documentation](https://docs.hivora.eu).
+
+## Quick start
+
+1. Find out which camera module you have: Rev. A (OV2640), Rev. B (OV3660) or Rev. C (OV5640).
+2. Open the matching print plate `Hivora_Sense_Druckplatte_A1mini_<camera>_V120.3mf` in Bambu Studio,
+   or slice the single STL files for your printer.
+3. Print in PETG at 0.16 mm layer height, without supports.
+4. Assemble the parts following the documentation at <https://docs.hivora.eu>.
+
+Questions, print results and ideas are welcome in the [forum](https://hivora.discourse.group/).
+
+## License
+
+GNU General Public License v3, see [LICENSE](LICENSE).
