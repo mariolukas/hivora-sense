@@ -222,3 +222,13 @@ __marimo__/
 
 # Claude Code (lokal)
 .claude/
+
+# 3D files: only the current print files are published, the FreeCAD sources stay local
+3D_Files/*
+!3D_Files/Konstruktion/
+3D_Files/Konstruktion/*
+!3D_Files/Konstruktion/v12/
+3D_Files/Konstruktion/v12/*
+!3D_Files/Konstruktion/v12/Druckdateien/
+3D_Files/Konstruktion/v12/Druckdateien/_alt_*/
+3D_Files/Konstruktion/v12/Druckdateien/01_dach_V120.stl
