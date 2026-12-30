@@ -41,7 +41,7 @@ Die Zeitangaben sind ungefähr. Seeed hat die OV2640 am 30. Juni 2025 durch die 
 
 ## Druckplatten (Bambu Studio, A1 mini)
 
-Je Kameramodul eine Platte mit allen Teilen für einen Hivora Sense in Drucklage. PETG, 0,16 mm Schichthöhe, ohne Stützen, etwa 3 h. Die Platte vor dem Druck in Bambu Studio neu slicen.
+Je Kameramodul eine Platte mit allen Teilen für einen Hivora Sense in Drucklage. PETG, 0,16 mm Schichthöhe, etwa 3 h. Die Kameragehäusehälften und der Ständer brauchen Stützen (Tree, nur auf dem Druckbett); auf den Platten sind sie schon eingeschaltet. Die Platte vor dem Druck in Bambu Studio neu slicen.
 
 | Kamera | Druckplatte |
 |---|---|
@@ -73,7 +73,7 @@ Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kame
 1. Kameramodul bestimmen (siehe [oben](#welche-kamera-habe-ich)): Rev. A (OV2640), Rev. B (OV3660) oder Rev. C (OV5640).
 2. Die passende Druckplatte `Hivora_Sense_Druckplatte_A1mini_<Kamera>_V120.3mf` in Bambu Studio öffnen
    oder die einzelnen STL-Dateien für den eigenen Drucker slicen.
-3. In PETG mit 0,16 mm Schichthöhe ohne Stützen drucken.
+3. In PETG mit 0,16 mm Schichthöhe drucken. Kameragehäusehälften und Ständer brauchen Stützen (Tree, nur auf dem Druckbett), die übrigen Teile nicht.
 4. Die Teile nach der Dokumentation auf <https://docs.hivora.eu> zusammenbauen.
 
 Fragen, Druckergebnisse und Ideen gerne im [Forum](https://hivora.discourse.group/).

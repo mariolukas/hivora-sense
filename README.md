@@ -41,7 +41,7 @@ The dates are approximate. Seeed replaced the OV2640 with the OV3660 on 30 June 
 
 ## Print plates (Bambu Studio, A1 mini)
 
-One plate per camera module, with all parts for one Hivora Sense in print orientation. PETG, 0.16 mm layer height, no supports, about 3 h. Re-slice the plate in Bambu Studio before printing.
+One plate per camera module, with all parts for one Hivora Sense in print orientation. PETG, 0.16 mm layer height, about 3 h. The camera housing halves and the stand need supports (tree, on build plate only); they are already enabled on the plates. Re-slice the plate in Bambu Studio before printing.
 
 | Camera | Print plate |
 |---|---|
@@ -73,7 +73,7 @@ You need **one** stand and **one** focus tool, matching your camera. Bought part
 1. Find out which camera module you have (see [above](#which-camera-do-i-have)): Rev. A (OV2640), Rev. B (OV3660) or Rev. C (OV5640).
 2. Open the matching print plate `Hivora_Sense_Druckplatte_A1mini_<camera>_V120.3mf` in Bambu Studio,
    or slice the single STL files for your printer.
-3. Print in PETG at 0.16 mm layer height, without supports.
+3. Print in PETG at 0.16 mm layer height. Camera housing halves and stand need supports (tree, on build plate only), the other parts print without.
 4. Assemble the parts following the documentation at <https://docs.hivora.eu>.
 
 Questions, print results and ideas are welcome in the [forum](https://hivora.discourse.group/).

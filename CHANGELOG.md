@@ -13,6 +13,8 @@ published in this repository. Format loosely follows [Keep a Changelog](https://
 - All stands lie parallel to the plate edges; the REV A stand is no longer placed at 45°.
 - The plates use the roof with the Hivora logo.
 - Published the print files of V120 in this repository.
+- Supports (tree, on build plate only) enabled on the plates for the camera housing halves and the stand.
+  They are needed for these parts.
 
 ### 2026-12-29
 - Focus tool for the OV2640 lens (REV A).
@@ -39,9 +41,9 @@ published in this repository. Format loosely follows [Keep a Changelog](https://
 - The camera chamber fits both the original XIAO camera module and the OV5640 120° module.
 
 ### 2026-10-27 – first V120
-- The camera housing halves print lying flat on their outer face without supports.
+- The camera housing halves print lying flat on their outer face.
 - Dovetail with 45° flanks and one fixed latch nose holds the housing in the stand.
-- Stand arm with fillet and two ribs that print without supports.
+- Stand arm with fillet and two ribs.
 - Spring tongue in the top of the left housing half joins the two halves.
 - Antenna clip on the front face of the right half, LED windows thinned from the inside.
 - The lens axis sits exactly on the pot axis.
