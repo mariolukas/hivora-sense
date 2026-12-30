@@ -20,9 +20,21 @@ Die FreeCAD-Quelldateien sind hier nicht veröffentlicht.
 |---|---|
 | `3D_Files/Konstruktion/v12/Druckdateien/` | Druckdateien der Konstruktion V120: je Kameramodul eine Druckplatte (3MF) und jedes Teil als einzelne STL |
 | `3D_Files/Konstruktion/v12/Druckdateien/LIESMICH.md` | Welche Datei für welche Kamera, Material und Druckeinstellungen ([English](3D_Files/Konstruktion/v12/Druckdateien/README.md)) |
-| `images/` | Bilder der Teile und Druckplatten für diese Übersicht |
+| `images/` | Bilder der Teile und Druckplatten, Fotos der Kameramodule |
 | `CHANGELOG.de.md` | Änderungen an der Konstruktion, nach Version ([English](CHANGELOG.md)) |
 | `LICENSE` | GNU General Public License v3 |
+
+## Welche Kamera habe ich?
+
+Seeed hat beim XIAO ESP32-S3 Sense mehrfach das Kameramodul gewechselt. Ständer und Fokuswerkzeug
+müssen zur Kamera passen. Welche du hast, erkennst du an der Aufschrift auf dem gelben Flachbandkabel
+zwischen Kamera und Platine.
+
+| Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
+|---|---|---|
+| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Kameramodul Rev. A: kleines Objektiv in einem hohen, eckigen Halter, auf dem Flachbandkabel steht MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Kameramodul Rev. B: größeres Objektiv mit breitem Ring, auf dem Flachbandkabel steht OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Kameramodul Rev. C: Objektiv mit Kerben am Rand, auf dem Flachbandkabel steht OV5640"> |
+| Flachbandkabel: **MJY20FF-F3** (ältere Module) | Flachbandkabel: **OV3660** | Flachbandkabel: **OV5640** (aktuelle Module, Fixfokus) |
+| Langer Ständer, Fokuswerkzeug OV2640, Platte `…_OV2640_V120.3mf` | Normaler Ständer, Fokusgriff OV3660, Platte `…_OV3660_V120.3mf` | Normaler Ständer, Fokuswerkzeug OV5640, Platte `…_OV5640_V120.3mf` |
 
 ## Druckplatten (Bambu Studio, A1 mini)
 
@@ -46,7 +58,6 @@ Jedes Teil als einzelne STL, schon in Drucklage. Ein Klick auf den Dateinamen ö
 | <img src="images/teile/kameragehaeuse_links.webp" width="110" alt="Kameragehäuse, linke Hälfte"> | Kameragehäuse, linke Hälfte | [`02_kameragehaeuse_V120_links_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_links_Drucklage.stl) | 1 |
 | <img src="images/teile/kameragehaeuse_rechts.webp" width="110" alt="Kameragehäuse, rechte Hälfte (Antennenclip)"> | Kameragehäuse, rechte Hälfte (Antennenclip) | [`02_kameragehaeuse_V120_rechts_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_rechts_Drucklage.stl) | 1 |
 | <img src="images/teile/dach.webp" width="110" alt="Dach mit Hivora-Logo (5 mm Brim)"> | Dach mit Hivora-Logo (5 mm Brim) | [`01b_dach_logo_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01b_dach_logo_V120.stl) | 1 |
-| <img src="images/teile/dach.webp" width="110" alt="Dach ohne Logo (Alternative)"> | Dach ohne Logo (Alternative) | [`01_dach_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01_dach_V120.stl) | – |
 | <img src="images/teile/fokuswerkzeug_ov2640.webp" width="110" alt="Fokuswerkzeug OV2640"> | Fokuswerkzeug OV2640 | [`90_fokuswerkzeug_OV2640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/90_fokuswerkzeug_OV2640_V120.stl) | 1 (OV2640) |
 | <img src="images/teile/fokusgriff_ov3660.webp" width="110" alt="Fokusgriff OV3660"> | Fokusgriff OV3660 | [`92_fokusgriff_OV3660_lang_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/92_fokusgriff_OV3660_lang_V120.stl) | 1 (OV3660) |
 | <img src="images/teile/fokuswerkzeug_ov5640.webp" width="110" alt="Fokuswerkzeug OV5640"> | Fokuswerkzeug OV5640 | [`91_fokuswerkzeug_OV5640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/91_fokuswerkzeug_OV5640_V120.stl) | 1 (OV5640) |
@@ -55,7 +66,7 @@ Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kame
 
 ## Schnellstart
 
-1. Kameramodul bestimmen: Rev. A (OV2640), Rev. B (OV3660) oder Rev. C (OV5640).
+1. Kameramodul bestimmen (siehe [oben](#welche-kamera-habe-ich)): Rev. A (OV2640), Rev. B (OV3660) oder Rev. C (OV5640).
 2. Die passende Druckplatte `Hivora_Sense_Druckplatte_A1mini_<Kamera>_V120.3mf` in Bambu Studio öffnen
    oder die einzelnen STL-Dateien für den eigenen Drucker slicen.
 3. In PETG mit 0,16 mm Schichthöhe ohne Stützen drucken.

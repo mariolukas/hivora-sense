@@ -20,9 +20,21 @@ The FreeCAD source files are not published here.
 |---|---|
 | `3D_Files/Konstruktion/v12/Druckdateien/` | Print files of design version V120: one print plate (3MF) per camera module and every part as a single STL |
 | `3D_Files/Konstruktion/v12/Druckdateien/README.md` | Which file to print for which camera, material and print settings ([Deutsch](3D_Files/Konstruktion/v12/Druckdateien/LIESMICH.md)) |
-| `images/` | Renderings of the parts and print plates used in this README |
+| `images/` | Renderings of the parts and print plates, photos of the camera modules |
 | `CHANGELOG.md` | Changes to the design, by version ([Deutsch](CHANGELOG.de.md)) |
 | `LICENSE` | GNU General Public License v3 |
+
+## Which camera do I have?
+
+Seeed has changed the camera module of the XIAO ESP32-S3 Sense several times. The stand and the focus
+tool must match your camera. The label on the yellow flex cable between camera and board tells you
+which one you have.
+
+| Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
+|---|---|---|
+| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Camera module Rev. A: small lens in a tall square holder, the flex cable reads MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Camera module Rev. B: larger lens with a wide ring, the flex cable reads OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Camera module Rev. C: lens with notches on the rim, the flex cable reads OV5640"> |
+| Flex cable: **MJY20FF-F3** (older modules) | Flex cable: **OV3660** | Flex cable: **OV5640** (current modules, fixed focus) |
+| Long stand, focus tool OV2640, plate `…_OV2640_V120.3mf` | Normal stand, focus grip OV3660, plate `…_OV3660_V120.3mf` | Normal stand, focus tool OV5640, plate `…_OV5640_V120.3mf` |
 
 ## Print plates (Bambu Studio, A1 mini)
 
@@ -46,7 +58,6 @@ Every part as a single STL, already in print orientation. Click a file name to o
 | <img src="images/teile/kameragehaeuse_links.webp" width="110" alt="Camera housing, left half"> | Camera housing, left half | [`02_kameragehaeuse_V120_links_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_links_Drucklage.stl) | 1 |
 | <img src="images/teile/kameragehaeuse_rechts.webp" width="110" alt="Camera housing, right half (antenna clip)"> | Camera housing, right half (antenna clip) | [`02_kameragehaeuse_V120_rechts_Drucklage.stl`](3D_Files/Konstruktion/v12/Druckdateien/02_kameragehaeuse_V120_rechts_Drucklage.stl) | 1 |
 | <img src="images/teile/dach.webp" width="110" alt="Roof with Hivora logo (5 mm brim)"> | Roof with Hivora logo (5 mm brim) | [`01b_dach_logo_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01b_dach_logo_V120.stl) | 1 |
-| <img src="images/teile/dach.webp" width="110" alt="Roof without logo (alternative)"> | Roof without logo (alternative) | [`01_dach_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/01_dach_V120.stl) | – |
 | <img src="images/teile/fokuswerkzeug_ov2640.webp" width="110" alt="Focus tool OV2640"> | Focus tool OV2640 | [`90_fokuswerkzeug_OV2640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/90_fokuswerkzeug_OV2640_V120.stl) | 1 (OV2640) |
 | <img src="images/teile/fokusgriff_ov3660.webp" width="110" alt="Focus grip OV3660"> | Focus grip OV3660 | [`92_fokusgriff_OV3660_lang_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/92_fokusgriff_OV3660_lang_V120.stl) | 1 (OV3660) |
 | <img src="images/teile/fokuswerkzeug_ov5640.webp" width="110" alt="Focus tool OV5640"> | Focus tool OV5640 | [`91_fokuswerkzeug_OV5640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/91_fokuswerkzeug_OV5640_V120.stl) | 1 (OV5640) |
@@ -55,7 +66,7 @@ You need **one** stand and **one** focus tool, matching your camera. Bought part
 
 ## Quick start
 
-1. Find out which camera module you have: Rev. A (OV2640), Rev. B (OV3660) or Rev. C (OV5640).
+1. Find out which camera module you have (see [above](#which-camera-do-i-have)): Rev. A (OV2640), Rev. B (OV3660) or Rev. C (OV5640).
 2. Open the matching print plate `Hivora_Sense_Druckplatte_A1mini_<camera>_V120.3mf` in Bambu Studio,
    or slice the single STL files for your printer.
 3. Print in PETG at 0.16 mm layer height, without supports.

@@ -16,12 +16,12 @@ on a Bambu Lab A1 mini.
 | Rev. B | OV3660 | `03_staender`, the normal stand |
 | Rev. C | OV5640 | `03_staender`, the normal stand |
 
-How to tell the cameras apart: [docs.hivora.eu](https://docs.hivora.eu).
+Photos of the flex cables to tell the cameras apart: [main README](../../../../README.md#which-camera-do-i-have).
 
 ## Print plates (Bambu Studio, A1 mini)
 
 One plate per camera module. Each plate holds roof, base, lid ring, the matching stand, both camera
-housing halves and the focus tool for that camera. The roof on the plates is the one with the logo.
+housing halves and the focus tool for that camera. The roof carries the Hivora logo.
 All stands lie parallel to the plate edges.
 
 | File | Content |
@@ -36,8 +36,7 @@ Slice the plate again in Bambu Studio before printing; the preview images in the
 
 | File | Part |
 |---|---|
-| `01_dach_V120.stl` | Roof without logo |
-| `01b_dach_logo_V120.stl` | Roof with raised Hivora logo (the roof on the plates), print with a 5 mm brim |
+| `01b_dach_logo_V120.stl` | Roof with raised Hivora logo, print with a 5 mm brim |
 | `02_kameragehaeuse_V120_links_Drucklage.stl` | Camera housing, left half |
 | `02_kameragehaeuse_V120_rechts_Drucklage.stl` | Camera housing, right half |
 | `03_staender_V120_Drucklage.stl` | Normal stand (Rev. B, C) |

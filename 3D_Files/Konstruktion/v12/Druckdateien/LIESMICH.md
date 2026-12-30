@@ -16,7 +16,7 @@ auf dem Bambu Lab A1 mini etwa 3 h.
 | Rev. B | OV3660 | `03_staender`, der normale Ständer |
 | Rev. C | OV5640 | `03_staender`, der normale Ständer |
 
-Wie du die Kameras unterscheidest: [docs.hivora.eu](https://docs.hivora.eu).
+Fotos der Flachbandkabel zum Unterscheiden der Kameras: [Haupt-LIESMICH](../../../../LIESMICH.md#welche-kamera-habe-ich).
 
 ## Druckplatten (Bambu Studio, A1 mini)
 
@@ -36,8 +36,7 @@ Die Platte vor dem Druck in Bambu Studio neu slicen, die Vorschaubilder in den D
 
 | Datei | Teil |
 |---|---|
-| `01_dach_V120.stl` | Dach ohne Logo |
-| `01b_dach_logo_V120.stl` | Dach mit erhabenem Hivora-Logo (das Dach auf den Platten), mit 5 mm Brim drucken |
+| `01b_dach_logo_V120.stl` | Dach mit erhabenem Hivora-Logo, mit 5 mm Brim drucken |
 | `02_kameragehaeuse_V120_links_Drucklage.stl` | Kameragehäuse, linke Hälfte |
 | `02_kameragehaeuse_V120_rechts_Drucklage.stl` | Kameragehäuse, rechte Hälfte |
 | `03_staender_V120_Drucklage.stl` | Normaler Ständer (Rev. B, C) |
