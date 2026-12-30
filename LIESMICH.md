@@ -32,7 +32,7 @@ zwischen Kamera und Platine.
 
 | Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
 |---|---|---|
-| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Kameramodul Rev. A: kleines Objektiv in einem hohen, eckigen Halter, auf dem Flachbandkabel steht MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Kameramodul Rev. B: größeres Objektiv mit breitem Ring, auf dem Flachbandkabel steht OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Kameramodul Rev. C: Objektiv mit Kerben am Rand, auf dem Flachbandkabel steht OV5640"> |
+| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="180" alt="Kameramodul Rev. A: kleines Objektiv in einem hohen, eckigen Halter, auf dem Flachbandkabel steht MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="180" alt="Kameramodul Rev. B: größeres Objektiv mit breitem Ring, auf dem Flachbandkabel steht OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="180" alt="Kameramodul Rev. C: Objektiv mit Kerben am Rand, auf dem Flachbandkabel steht OV5640"> |
 | Ausgeliefert ab 2023 (Marktstart) bis Mitte 2025 | Ausgeliefert ab Mitte 2025 | Ausgeliefert ab etwa Herbst 2026 |
 | Flachbandkabel: **MJY20FF-F3** | Flachbandkabel: **OV3660** | Flachbandkabel: **OV5640** (Fixfokus) |
 | Langer Ständer, Fokuswerkzeug OV2640, Platte `…_OV2640_V120.3mf` | Normaler Ständer, Fokusgriff OV3660, Platte `…_OV3660_V120.3mf` | Normaler Ständer, Fokuswerkzeug OV5640, Platte `…_OV5640_V120.3mf` |
@@ -41,12 +41,13 @@ Die Zeitangaben sind ungefähr. Seeed hat die OV2640 am 30. Juni 2025 durch die 
 
 ## Druckplatten (Bambu Studio, A1 mini)
 
-Je Kameramodul eine Platte mit allen Teilen für einen Hivora Sense in Drucklage. PETG, 0,16 mm Schichthöhe, ohne Stützen, etwa 3 h. Die Platte vor dem Druck in Bambu Studio neu slicen.
+Je Kameramodul eine Platte mit allen Teilen für einen Hivora Sense in Drucklage. PETG, 0,16 mm Schichthöhe, etwa 3 h. Die Kameragehäusehälften und der Ständer brauchen Stützen (Tree, nur auf dem Druckbett); auf den Platten sind sie schon eingeschaltet. Die Platte vor dem Druck in Bambu Studio neu slicen.
 
-| OV2640 | OV3660 | OV5640 |
-|---|---|---|
-| <img src="images/druckplatten/druckplatte-ov2640.webp" width="260" alt="Druckplatte OV2640"> | <img src="images/druckplatten/druckplatte-ov3660.webp" width="260" alt="Druckplatte OV3660"> | <img src="images/druckplatten/druckplatte-ov5640.webp" width="260" alt="Druckplatte OV5640"> |
-| [`Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf) |
+| Kamera | Druckplatte |
+|---|---|
+| **Rev. A**<br>OV2640 | <img src="images/druckplatten/druckplatte-ov2640.webp" width="400" alt="Druckplatte OV2640"><br>[`Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf)<br>langer Ständer, Fokuswerkzeug OV2640 |
+| **Rev. B**<br>OV3660 | <img src="images/druckplatten/druckplatte-ov3660.webp" width="400" alt="Druckplatte OV3660"><br>[`Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf)<br>normaler Ständer, Fokusgriff OV3660 |
+| **Rev. C**<br>OV5640 | <img src="images/druckplatten/druckplatte-ov5640.webp" width="400" alt="Druckplatte OV5640"><br>[`Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf)<br>normaler Ständer, Fokuswerkzeug OV5640 |
 
 ## Stückliste
 
@@ -72,7 +73,7 @@ Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kame
 1. Kameramodul bestimmen (siehe [oben](#welche-kamera-habe-ich)): Rev. A (OV2640), Rev. B (OV3660) oder Rev. C (OV5640).
 2. Die passende Druckplatte `Hivora_Sense_Druckplatte_A1mini_<Kamera>_V120.3mf` in Bambu Studio öffnen
    oder die einzelnen STL-Dateien für den eigenen Drucker slicen.
-3. In PETG mit 0,16 mm Schichthöhe ohne Stützen drucken.
+3. In PETG mit 0,16 mm Schichthöhe drucken. Kameragehäusehälften und Ständer brauchen Stützen (Tree, nur auf dem Druckbett), die übrigen Teile nicht.
 4. Die Teile nach der Dokumentation auf <https://docs.hivora.eu> zusammenbauen.
 
 Fragen, Druckergebnisse und Ideen gerne im [Forum](https://hivora.discourse.group/).

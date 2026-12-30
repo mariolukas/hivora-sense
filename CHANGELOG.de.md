@@ -14,6 +14,8 @@ Druckdateien der aktuellen Version veröffentlicht. Das Format folgt grob
 - Alle Ständer liegen parallel zu den Plattenkanten, der REV-A-Ständer liegt nicht mehr um 45° gedreht.
 - Die Platten verwenden das Dach mit Hivora-Logo.
 - Druckdateien von V120 in diesem Repository veröffentlicht.
+- Stützen (Tree, nur auf dem Druckbett) auf den Platten für die Kameragehäusehälften und den Ständer
+  eingeschaltet. Diese Teile brauchen sie.
 
 ### 2026-12-29
 - Fokuswerkzeug für das OV2640-Objektiv (REV A).
@@ -40,9 +42,9 @@ Druckdateien der aktuellen Version veröffentlicht. Das Format folgt grob
 - Die Kamerakammer passt für das originale XIAO-Kameramodul und das OV5640-Modul mit 120°.
 
 ### 2026-10-27 – erste V120
-- Die Kameragehäusehälften werden liegend auf der Außenseite ohne Stützen gedruckt.
+- Die Kameragehäusehälften werden liegend auf der Außenseite gedruckt.
 - Schwalbenschwanz mit 45°-Flanken und einer festen Rastnase hält das Gehäuse im Ständer.
-- Ständerarm mit Verrundung und zwei Rippen, die ohne Stützen drucken.
+- Ständerarm mit Verrundung und zwei Rippen.
 - Eine Federzunge oben in der linken Gehäusehälfte verbindet die beiden Hälften.
 - Antennenclip an der Vorderseite der rechten Hälfte, LED-Fenster von innen ausgedünnt.
 - Die Objektivachse liegt genau auf der Topfachse.

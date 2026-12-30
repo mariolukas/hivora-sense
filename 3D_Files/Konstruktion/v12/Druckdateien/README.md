@@ -3,9 +3,10 @@
 **English** · [Deutsch](LIESMICH.md)
 
 Ready-to-print files for the Hivora Sense camera attachment. All parts are already in print
-orientation and print without supports. Pictures of every part: [main README](../../../../README.md).
+orientation. Pictures of every part: [main README](../../../../README.md).
 
-**Material and settings:** PETG, 0.16 mm layer height, no supports. A full plate takes about 3 h
+**Material and settings:** PETG, 0.16 mm layer height. The camera housing halves and the stand need
+supports (tree, on build plate only); the plates have them enabled. All other parts print without supports. A full plate takes about 3 h
 on a Bambu Lab A1 mini.
 
 ## Which camera do I have?

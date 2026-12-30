@@ -2,10 +2,11 @@
 
 [English](README.md) · **Deutsch**
 
-Druckfertige Dateien für den Kameraaufsatz Hivora Sense. Alle Teile liegen schon in Drucklage und
-werden ohne Stützen gedruckt. Bilder aller Teile: [Haupt-LIESMICH](../../../../LIESMICH.md).
+Druckfertige Dateien für den Kameraaufsatz Hivora Sense. Alle Teile liegen schon in Drucklage. Bilder aller Teile: [Haupt-LIESMICH](../../../../LIESMICH.md).
 
-**Material und Einstellungen:** PETG, 0,16 mm Schichthöhe, ohne Stützen. Eine volle Platte dauert
+**Material und Einstellungen:** PETG, 0,16 mm Schichthöhe. Die Kameragehäusehälften und der Ständer
+brauchen Stützen (Tree, nur auf dem Druckbett); auf den Platten sind sie eingeschaltet. Alle anderen
+Teile drucken ohne Stützen. Eine volle Platte dauert
 auf dem Bambu Lab A1 mini etwa 3 h.
 
 ## Welche Kamera habe ich?
