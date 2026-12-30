@@ -33,8 +33,11 @@ zwischen Kamera und Platine.
 | Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
 |---|---|---|
 | <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Kameramodul Rev. A: kleines Objektiv in einem hohen, eckigen Halter, auf dem Flachbandkabel steht MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Kameramodul Rev. B: größeres Objektiv mit breitem Ring, auf dem Flachbandkabel steht OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Kameramodul Rev. C: Objektiv mit Kerben am Rand, auf dem Flachbandkabel steht OV5640"> |
-| Flachbandkabel: **MJY20FF-F3** (ältere Module) | Flachbandkabel: **OV3660** | Flachbandkabel: **OV5640** (aktuelle Module, Fixfokus) |
+| Ausgeliefert ab 2023 (Marktstart) bis Mitte 2025 | Ausgeliefert ab Mitte 2025 | Ausgeliefert ab etwa Herbst 2026 |
+| Flachbandkabel: **MJY20FF-F3** | Flachbandkabel: **OV3660** | Flachbandkabel: **OV5640** (Fixfokus) |
 | Langer Ständer, Fokuswerkzeug OV2640, Platte `…_OV2640_V120.3mf` | Normaler Ständer, Fokusgriff OV3660, Platte `…_OV3660_V120.3mf` | Normaler Ständer, Fokuswerkzeug OV5640, Platte `…_OV5640_V120.3mf` |
+
+Die Zeitangaben sind ungefähr. Seeed hat die OV2640 am 30. Juni 2025 durch die OV3660 ersetzt ([PCN20250630-010](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/PCN-XIAO_ESP32-S3_Sense_Series_Camera_Upgrade.pdf)). Für den Wechsel zur OV5640 gibt es keine Änderungsmitteilung, er steht seit Oktober 2026 im [Seeed-Wiki](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/). In jeder Übergangszeit und aus älteren Händlerbeständen können Boards noch mit der vorherigen Kamera kommen. Prüf deshalb immer die Aufschrift auf dem Flachbandkabel.
 
 ## Druckplatten (Bambu Studio, A1 mini)
 

@@ -33,8 +33,11 @@ which one you have.
 | Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
 |---|---|---|
 | <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Camera module Rev. A: small lens in a tall square holder, the flex cable reads MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Camera module Rev. B: larger lens with a wide ring, the flex cable reads OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Camera module Rev. C: lens with notches on the rim, the flex cable reads OV5640"> |
-| Flex cable: **MJY20FF-F3** (older modules) | Flex cable: **OV3660** | Flex cable: **OV5640** (current modules, fixed focus) |
+| Shipped from 2023 (launch) until mid-2025 | Shipped from mid-2025 | Shipped from about autumn 2026 |
+| Flex cable: **MJY20FF-F3** | Flex cable: **OV3660** | Flex cable: **OV5640** (fixed focus) |
 | Long stand, focus tool OV2640, plate `…_OV2640_V120.3mf` | Normal stand, focus grip OV3660, plate `…_OV3660_V120.3mf` | Normal stand, focus tool OV5640, plate `…_OV5640_V120.3mf` |
+
+The dates are approximate. Seeed replaced the OV2640 with the OV3660 on 30 June 2025 ([PCN20250630-010](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/PCN-XIAO_ESP32-S3_Sense_Series_Camera_Upgrade.pdf)); the switch to the OV5640 has no change notice and is only documented in the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) since October 2026. During each changeover, and from older dealer stock, boards may still come with the previous camera, so always check the label on the flex cable.
 
 ## Print plates (Bambu Studio, A1 mini)
 
