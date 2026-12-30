@@ -49,7 +49,7 @@ Slice the plate again in Bambu Studio before printing; the preview images in the
 | `92_fokusgriff_OV3660_lang_V120.stl` | Focus grip for the OV3660 lens (Rev. B) |
 
 The focus tools adjust the lens while the camera sits in the housing. How to focus the camera:
-[docs.hivora.eu](https://docs.hivora.eu).
+[English](https://docs.hivora.eu/en/sense/kamera-einstellen.html) · [Deutsch](https://docs.hivora.eu/de/sense/kamera-einstellen.html).
 
 ## File names
 

@@ -8,11 +8,15 @@ Die FreeCAD-Quelldateien sind hier nicht veröffentlicht.
 
 ## Links
 
-- Dokumentation (Aufbau, 3D-Druck, Software, Konfiguration): <https://docs.hivora.eu>
+- Dokumentation: <https://docs.hivora.eu>
+  - Aufbauanleitung: [Englisch](https://docs.hivora.eu/en/sense/montage.html) · [Deutsch](https://docs.hivora.eu/de/sense/montage.html)
+  - Material und Stückliste: [Englisch](https://docs.hivora.eu/en/sense/material.html) · [Deutsch](https://docs.hivora.eu/de/sense/material.html)
+  - 3D-Druck: [Englisch](https://docs.hivora.eu/en/sense/3d-druck.html) · [Deutsch](https://docs.hivora.eu/de/sense/3d-druck.html)
+  - Kamera scharf stellen: [Englisch](https://docs.hivora.eu/en/sense/kamera-einstellen.html) · [Deutsch](https://docs.hivora.eu/de/sense/kamera-einstellen.html)
+  - Software und Firmware: [Englisch](https://docs.hivora.eu/en/sense/software.html) · [Deutsch](https://docs.hivora.eu/de/sense/software.html)
+  - Fehlersuche, Kameras unterscheiden: [Englisch](https://docs.hivora.eu/en/sense/fehlersuche.html#kamera-revision) · [Deutsch](https://docs.hivora.eu/de/sense/fehlersuche.html#kamera-revision)
 - Website: <https://hivora.eu>
 - Community-Forum: <https://hivora.discourse.group/>
-  - Aufbauanleitung: <https://hivora.discourse.group/t/aufbauanleitung-hivora-sense-locktopf/12>
-  - Firmware-Releases: <https://hivora.discourse.group/t/hivora-sense-firmware-releases/28>
 
 ## Inhalt
 
@@ -66,7 +70,7 @@ Jedes Teil als einzelne STL, schon in Drucklage. Ein Klick auf den Dateinamen ö
 | <img src="images/teile/fokusgriff_ov3660.webp" width="110" alt="Fokusgriff OV3660"> | Fokusgriff OV3660 | [`92_fokusgriff_OV3660_lang_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/92_fokusgriff_OV3660_lang_V120.stl) | 1 (OV3660) |
 | <img src="images/teile/fokuswerkzeug_ov5640.webp" width="110" alt="Fokuswerkzeug OV5640"> | Fokuswerkzeug OV5640 | [`91_fokuswerkzeug_OV5640_V120.stl`](3D_Files/Konstruktion/v12/Druckdateien/91_fokuswerkzeug_OV5640_V120.stl) | 1 (OV5640) |
 
-Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kamera. Die Kaufteile (Becher, XIAO ESP32-S3 Sense, microSD-Karte, Kabel) stehen in der [Dokumentation](https://docs.hivora.eu).
+Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kamera. Die Kaufteile (Becher, XIAO ESP32-S3 Sense, microSD-Karte, Kabel) stehen unter Material und Stückliste ([Englisch](https://docs.hivora.eu/en/sense/material.html) · [Deutsch](https://docs.hivora.eu/de/sense/material.html)).
 
 ## Schnellstart
 
@@ -74,7 +78,7 @@ Du brauchst **einen** Ständer und **ein** Fokuswerkzeug, passend zu deiner Kame
 2. Die passende Druckplatte `Hivora_Sense_Druckplatte_A1mini_<Kamera>_V120.3mf` in Bambu Studio öffnen
    oder die einzelnen STL-Dateien für den eigenen Drucker slicen.
 3. In PETG mit 0,16 mm Schichthöhe drucken. Kameragehäusehälften und Ständer brauchen Stützen (Tree, nur auf dem Druckbett), die übrigen Teile nicht.
-4. Die Teile nach der Dokumentation auf <https://docs.hivora.eu> zusammenbauen.
+4. Die Teile nach der Aufbauanleitung zusammenbauen ([Englisch](https://docs.hivora.eu/en/sense/montage.html) · [Deutsch](https://docs.hivora.eu/de/sense/montage.html)).
 
 Fragen, Druckergebnisse und Ideen gerne im [Forum](https://hivora.discourse.group/).
 
