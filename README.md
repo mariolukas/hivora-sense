@@ -32,7 +32,7 @@ which one you have.
 
 | Rev. A – OV2640 | Rev. B – OV3660 | Rev. C – OV5640 |
 |---|---|---|
-| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="220" alt="Camera module Rev. A: small lens in a tall square holder, the flex cable reads MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="220" alt="Camera module Rev. B: larger lens with a wide ring, the flex cable reads OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="220" alt="Camera module Rev. C: lens with notches on the rim, the flex cable reads OV5640"> |
+| <img src="images/kameras/kameramodul-ov2640-rev-a.jpeg" width="180" alt="Camera module Rev. A: small lens in a tall square holder, the flex cable reads MJY20FF-F3"> | <img src="images/kameras/kameramodul-ov3660-rev-b.jpeg" width="180" alt="Camera module Rev. B: larger lens with a wide ring, the flex cable reads OV3660"> | <img src="images/kameras/kameramodul-ov5640-rev-c.jpeg" width="180" alt="Camera module Rev. C: lens with notches on the rim, the flex cable reads OV5640"> |
 | Shipped from 2023 (launch) until mid-2025 | Shipped from mid-2025 | Shipped from about autumn 2026 |
 | Flex cable: **MJY20FF-F3** | Flex cable: **OV3660** | Flex cable: **OV5640** (fixed focus) |
 | Long stand, focus tool OV2640, plate `…_OV2640_V120.3mf` | Normal stand, focus grip OV3660, plate `…_OV3660_V120.3mf` | Normal stand, focus tool OV5640, plate `…_OV5640_V120.3mf` |
@@ -43,10 +43,11 @@ The dates are approximate. Seeed replaced the OV2640 with the OV3660 on 30 June 
 
 One plate per camera module, with all parts for one Hivora Sense in print orientation. PETG, 0.16 mm layer height, no supports, about 3 h. Re-slice the plate in Bambu Studio before printing.
 
-| OV2640 | OV3660 | OV5640 |
-|---|---|---|
-| <img src="images/druckplatten/druckplatte-ov2640.webp" width="260" alt="Print plate OV2640"> | <img src="images/druckplatten/druckplatte-ov3660.webp" width="260" alt="Print plate OV3660"> | <img src="images/druckplatten/druckplatte-ov5640.webp" width="260" alt="Print plate OV5640"> |
-| [`Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf) | [`Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf) |
+| Camera | Print plate |
+|---|---|
+| **Rev. A**<br>OV2640 | <img src="images/druckplatten/druckplatte-ov2640.webp" width="400" alt="Print plate OV2640"><br>[`Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf)<br>long stand, focus tool OV2640 |
+| **Rev. B**<br>OV3660 | <img src="images/druckplatten/druckplatte-ov3660.webp" width="400" alt="Print plate OV3660"><br>[`Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf)<br>normal stand, focus grip OV3660 |
+| **Rev. C**<br>OV5640 | <img src="images/druckplatten/druckplatte-ov5640.webp" width="400" alt="Print plate OV5640"><br>[`Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf`](3D_Files/Konstruktion/v12/Druckdateien/Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf)<br>normal stand, focus tool OV5640 |
 
 ## Parts list
 
