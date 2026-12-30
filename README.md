@@ -28,6 +28,15 @@ The FreeCAD source files are not published here.
 | `CHANGELOG.md` | Changes to the design, by version ([Deutsch](CHANGELOG.de.md)) |
 | `LICENSE` | GNU General Public License v3 |
 
+## Download
+
+All files for one camera as a ZIP (print plate and all parts as STL), from the [latest release](https://github.com/mariolukas/hivora-sense/releases/latest):
+
+- Rev. A, OV2640: [`Hivora_Sense_Druckdateien_OV2640.zip`](https://github.com/mariolukas/hivora-sense/releases/latest/download/Hivora_Sense_Druckdateien_OV2640.zip)
+- Rev. B, OV3660: [`Hivora_Sense_Druckdateien_OV3660.zip`](https://github.com/mariolukas/hivora-sense/releases/latest/download/Hivora_Sense_Druckdateien_OV3660.zip)
+- Rev. C, OV5640: [`Hivora_Sense_Druckdateien_OV5640.zip`](https://github.com/mariolukas/hivora-sense/releases/latest/download/Hivora_Sense_Druckdateien_OV5640.zip)
+- All three cameras: [`Hivora_Sense_Druckdateien_alle.zip`](https://github.com/mariolukas/hivora-sense/releases/latest/download/Hivora_Sense_Druckdateien_alle.zip)
+
 ## Which camera do I have?
 
 Seeed has changed the camera module of the XIAO ESP32-S3 Sense several times. The stand and the focus
