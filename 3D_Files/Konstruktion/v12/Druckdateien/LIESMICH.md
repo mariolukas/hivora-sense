@@ -49,7 +49,7 @@ Die Platte vor dem Druck in Bambu Studio neu slicen, die Vorschaubilder in den D
 | `92_fokusgriff_OV3660_lang_V120.stl` | Fokusgriff für das OV3660-Objektiv (Rev. B) |
 
 Mit den Fokuswerkzeugen stellst du das Objektiv bei eingebauter Kamera scharf. Anleitung:
-[docs.hivora.eu](https://docs.hivora.eu).
+[Englisch](https://docs.hivora.eu/en/sense/kamera-einstellen.html) · [Deutsch](https://docs.hivora.eu/de/sense/kamera-einstellen.html).
 
 ## Dateinamen
 
