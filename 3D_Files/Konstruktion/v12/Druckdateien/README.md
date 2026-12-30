@@ -15,14 +15,14 @@ on a Bambu Lab A1 mini.
 
 ## Print plates (Bambu Studio, A1 mini)
 
-Each plate holds roof, base, lid ring, stand and both camera housing halves.
+One plate per camera module. Each plate holds roof, base, lid ring, the matching stand, both camera
+housing halves and the focus tool for that camera. The roof on the plates is the one with the logo. All stands lie parallel to the plate edges.
 
 | File | Content |
 |---|---|
-| `Hivora_Sense_Druckplatte_A1mini_REV_B_V120.3mf` | Complete set REV B |
-| `Hivora_Sense_Druckplatte_A1mini_REV_B_mit_Werkzeug_V120.3mf` | REV B plus focus tool OV5640 and focus grip OV3660 |
-| `Hivora_Sense_Druckplatte_A1mini_REV_A_V120.3mf` | Complete set REV A |
-| `Hivora_Sense_Druckplatte_A1mini_REV_A_mit_Werkzeug_V120.3mf` | REV A plus focus tool OV2640 |
+| `Hivora_Sense_Druckplatte_A1mini_OV2640_V120.3mf` | REV A: stand REV A, focus tool OV2640 |
+| `Hivora_Sense_Druckplatte_A1mini_OV3660_V120.3mf` | REV B: stand, focus grip OV3660 |
+| `Hivora_Sense_Druckplatte_A1mini_OV5640_V120.3mf` | REV B: stand, focus tool OV5640 |
 
 Slice the plate again in Bambu Studio before printing; the preview images in the files may be outdated.
 
@@ -30,8 +30,8 @@ Slice the plate again in Bambu Studio before printing; the preview images in the
 
 | File | Part |
 |---|---|
-| `01_dach_V120.stl` | Roof |
-| `01b_dach_logo_V120.stl` | Roof with raised Hivora logo (alternative to `01_dach`, not on the plates yet) |
+| `01_dach_V120.stl` | Roof without logo |
+| `01b_dach_logo_V120.stl` | Roof with raised Hivora logo (the roof on the plates) |
 | `02_kameragehaeuse_V120_links_Drucklage.stl` | Camera housing, left half |
 | `02_kameragehaeuse_V120_rechts_Drucklage.stl` | Camera housing, right half |
 | `03_staender_V120_Drucklage.stl` | Stand REV B |
