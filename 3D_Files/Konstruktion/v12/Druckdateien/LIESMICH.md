@@ -39,8 +39,8 @@ Die Platte vor dem Druck in Bambu Studio neu slicen, die Vorschaubilder in den D
 | `01b_dach_logo_V120.stl` | Dach mit erhabenem Hivora-Logo, mit 5 mm Brim drucken |
 | `02_kameragehaeuse_V120_links_Drucklage.stl` | Kameragehäuse, linke Hälfte |
 | `02_kameragehaeuse_V120_rechts_Drucklage.stl` | Kameragehäuse, rechte Hälfte |
-| `03_staender_V120_Drucklage.stl` | Normaler Ständer (Rev. B, C) |
-| `03_staender_REV_A_V120_Drucklage.stl` | Langer Ständer (Rev. A) |
+| `03_staender_V120_Drucklage.stl` | Normaler Ständer für Rev. B (OV3660) und Rev. C (OV5640) |
+| `03_staender_REV_A_V120_Drucklage.stl` | Langer Ständer für Rev. A (OV2640) |
 | `10_deckelring_V080.stl` | Deckelring, umgedreht (Ösen auf dem Druckbett) |
 | `11_standfuss_V080.stl` | Standfuß |
 | `90_fokuswerkzeug_OV2640_V120.stl` | Fokuswerkzeug für das OV2640-Objektiv (Rev. A) |

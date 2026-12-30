@@ -39,8 +39,8 @@ Slice the plate again in Bambu Studio before printing; the preview images in the
 | `01b_dach_logo_V120.stl` | Roof with raised Hivora logo, print with a 5 mm brim |
 | `02_kameragehaeuse_V120_links_Drucklage.stl` | Camera housing, left half |
 | `02_kameragehaeuse_V120_rechts_Drucklage.stl` | Camera housing, right half |
-| `03_staender_V120_Drucklage.stl` | Normal stand (Rev. B, C) |
-| `03_staender_REV_A_V120_Drucklage.stl` | Long stand (Rev. A) |
+| `03_staender_V120_Drucklage.stl` | Normal stand for Rev. B (OV3660) and Rev. C (OV5640) |
+| `03_staender_REV_A_V120_Drucklage.stl` | Long stand for Rev. A (OV2640) |
 | `10_deckelring_V080.stl` | Lid ring, upside down (eyelets on the bed) |
 | `11_standfuss_V080.stl` | Base |
 | `90_fokuswerkzeug_OV2640_V120.stl` | Focus tool for the OV2640 lens (Rev. A) |
